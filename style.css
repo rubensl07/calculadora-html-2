@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    background-color: gray;
+}
+.output{
+    background-color: white;
+    margin: 2rem;
+    display: flex;
+    justify-content: center;
+}
+.teclado{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+}
+.tecla{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 250%;
+    height: 50px;
+    width: 50px;
+    background-color: blueviolet;
+    margin: 1rem;
+    cursor: pointer;
+}
